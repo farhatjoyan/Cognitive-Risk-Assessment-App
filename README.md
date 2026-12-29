@@ -34,7 +34,7 @@ Logistic regression had the highest AUROC and the smallest gap between training 
 2. A scikit-learn pipeline one-hot encodes the 10 categorical answers and passes the other 4 through as numbers.
 3. A logistic regression (L2 penalty) returns a probability, shown as low (under 30%), moderate (30 to 59%) or elevated (60% and over).
 
-Question wording and codes are in [docs/data-dictionary.md](docs/data-dictionary.md).
+Question wording and codes are in [docs/data-dictionary.md](docs/data_dictionary.md).
 
 ## Limitations and future work
 
